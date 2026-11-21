@@ -310,3 +310,7 @@ sustech-rag/
 5. **未接 vLLM**: LLM 全部走 API，无本地推理部署
 
 详细技术报告见 [FINAL_REPORT.md](FINAL_REPORT.md)。
+
+## License
+
+Code is released under the [MIT License](LICENSE). Campus documents and other third-party content in the knowledge base remain the property of their original sources and are not covered by this license.
