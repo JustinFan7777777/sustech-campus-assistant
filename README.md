@@ -2,7 +2,7 @@
 
 基于 Retrieval-Augmented Generation (RAG) 的南方科技大学校园知识库问答系统。AI 大语言模型课程 (2026 Spring) Project 1。
 
-**成员**: 张栩 12412509 · 范晓乐 12412307 · 杨伟铭 12412301
+**成员**: 张栩 · 范晓乐 · 杨伟铭
 
 ---
 
@@ -10,7 +10,7 @@
 
 ```bash
 # 1. 克隆仓库
-git clone https://github.com/FanXiaole/sustech-campus-assistant.git
+git clone https://github.com/JustinFan7777777/sustech-campus-assistant.git
 cd sustech-campus-assistant/sustech-rag
 
 # 2. 安装依赖
